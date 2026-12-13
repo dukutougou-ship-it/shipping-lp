@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>日泰シッピングサービス｜日本からタイへ船便で送る</title>
-<meta name="description" content="日本（千葉）からタイへ、船便専門のシッピングサービス。1kg 165バーツ。買い物代行は手数料無料。タイ国内は宅急便でお届けします。">
+<meta name="description" content="日本（千葉）からタイへ、船便専門のシッピングサービス。1kg 165バーツ。日本の通販でご自身で購入した商品を千葉の倉庫へ送るだけ。ご自身で買えない場合はご相談ください。タイ国内は宅急便でお届けします。">
 <style>
   :root{
     --navy:#0a2240; --navy-dark:#061831; --navy-mid:#103a6b;
@@ -121,6 +121,17 @@
   .shop-badge:hover{background:#fff;color:var(--navy)}
   @media(max-width:560px){.shop-badges{padding:32px 16px 36px}.shop-badges h3{font-size:20px}.shop-badge{width:calc(50% - 8px);padding:13px 6px;font-size:14.5px;letter-spacing:.03em}}
 
+  /* declaration */
+  .declare-list{list-style:none;counter-reset:declare;display:grid;grid-template-columns:1fr 1fr;gap:18px}
+  @media(max-width:760px){.declare-list{grid-template-columns:1fr}}
+  .declare-list li{background:#fff;border:1px solid var(--line);border-left:4px solid var(--navy-mid);padding:20px 22px 20px 68px;position:relative;font-size:15px}
+  .declare-list li::before{counter-increment:declare;content:counter(declare);position:absolute;left:20px;top:18px;width:32px;height:32px;border-radius:50%;background:var(--navy);color:#fff;font-weight:800;font-size:15px;display:flex;align-items:center;justify-content:center}
+  .declare-list li b{display:block;color:var(--navy);font-size:16.5px;margin-bottom:4px}
+  .declare-list li span{color:var(--muted);font-size:14px}
+  .declare-list li:last-child{grid-column:1/-1}
+  .declare-note{margin-top:24px;background:#fff8f8;border:1px dashed var(--red);padding:20px 24px;font-size:14.5px}
+  .declare-note b{color:var(--red)}
+
   /* prohibited */
   .ng-list{display:grid;grid-template-columns:repeat(3,1fr);gap:10px 26px;list-style:none}
   @media(max-width:760px){.ng-list{grid-template-columns:repeat(2,1fr)}}
@@ -157,7 +168,8 @@
     <nav>
       <a href="#price">料金</a>
       <a href="#flow">お届けまでの流れ</a>
-      <a href="#proxy">買い物代行</a>
+      <a href="#declaration">お荷物の申告</a>
+      <a href="#proxy">日本の通販で買う</a>
       <a href="#ng">送れないもの</a>
       <a href="#contact">お問合せ</a>
     </nav>
@@ -263,34 +275,56 @@
   </div>
 </section>
 
-<section id="proxy">
+<section id="declaration">
   <div class="wrap">
     <div class="sec-head">
-      <div class="en">SHOPPING PROXY</div>
-      <h2>買い物代行</h2>
+      <div class="en">DECLARATION</div>
+      <h2>お荷物の申告について</h2>
+      <p>ご利用いただきありがとうございます。お荷物を安全にお届けするため、以下の項目に詳細をご記入ください。</p>
+    </div>
+    <ol class="declare-list">
+      <li><b>トラッキングナンバー／発送番号</b></li>
+      <li><b>お荷物の内容</b><span>例：お菓子／おもちゃ／洋服<br>1つの箱の中に複数の種類がある場合も、全て大まかにご記入ください。</span></li>
+      <li><b>購入金額</b><span>ご不明な場合は、記入なしで結構です。</span></li>
+      <li><b>内容量</b><span>例：お菓子 一袋〜・一箱〜／飲み物 一本〜／服 1着〜<br>このようにご記入をお願いします。</span></li>
+      <li><b>お荷物の写真、または購入した物の画像、またはURL</b></li>
+    </ol>
+    <div class="declare-note">
+      <p>これらは全て、輸出する際、<b>税関に提出しなければならない内容</b>となっております。ご協力をお願いいたします。</p>
+      <p style="margin-top:10px">記載内容に漏れがある場合、お客様のお手元に届かない恐れがございます。その場合はご容赦いただけますと幸いです。</p>
+      <p style="margin-top:10px">何かご不明点などございましたら、遠慮なくご連絡ください。引き続きよろしくお願いいたします。</p>
+    </div>
+  </div>
+</section>
+
+<section id="proxy" class="soft">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="en">SHOPPING</div>
+      <h2>日本の通販で買ったものを送る</h2>
     </div>
     <div class="proxy">
       <div>
-        <span class="free">代行手数料 無料</span>
-        <h3>日本の通販で買いたいものを、<br>代わりにお買い物します。</h3>
-        <p>Amazon・楽天など、日本のネット通販の商品を代わりに購入し、船便でまとめてタイへお送りします。買いたい商品のページ（URL）を公式LINEで送ってください。</p>
+        <span class="free">ご自身で購入が基本です</span>
+        <h3>日本の通販で買ったものを、<br>千葉の倉庫へお送りください。</h3>
+        <p>買い物代行は行っておりません。Amazon・楽天など、日本のネット通販の商品はご自身で購入し、配送先を千葉の倉庫に指定してお送りください。ご自身で買えない場合は、公式LINEからご相談ください。</p>
         <div class="cta-row">
-          <a class="btn btn-line" href="https://lin.ee/4olHYrp" target="_blank" rel="noopener">LINEで商品を送る</a>
+          <a class="btn btn-line" href="https://lin.ee/4olHYrp" target="_blank" rel="noopener">LINEで相談する</a>
         </div>
       </div>
       <div class="proxy-card">
         <h4>ご利用の流れ</h4>
         <ol>
-          <li>買いたい商品のURLを公式LINEで送信</li>
-          <li>金額をご案内 → お支払い確認後に購入</li>
-          <li>千葉の倉庫に到着後、船便でタイへ</li>
-          <li>タイ国内は宅急便でお届け</li>
+          <li>日本の通販サイトでご自身で商品を購入</li>
+          <li>配送先を千葉の倉庫に指定（お名前を必ず記入）</li>
+          <li>送り状の写真とお届け先を申込フォームから送信</li>
+          <li>千葉の倉庫に到着後、船便でタイへ。タイ国内は宅急便でお届け</li>
         </ol>
       </div>
     </div>
     <div class="shop-badges">
       <h3>日本の通販サイトでお買い物をはじめる</h3>
-      <p class="shop-note">気になる商品を見つけたら、LINEでURLを送ってください。<b>代行手数料は無料</b>です。</p>
+      <p class="shop-note">気になる商品はご自身で購入して、千葉の倉庫へお送りください。ご自身で買えない場合はご相談ください。</p>
       <div class="badge-row">
         <a class="shop-badge" href="https://www.rakuten.co.jp/" target="_blank" rel="noopener">楽天市場</a>
         <a class="shop-badge" href="https://rakuma.rakuten.co.jp/" target="_blank" rel="noopener">楽天ラクマ</a>
@@ -303,7 +337,7 @@
   </div>
 </section>
 
-<section id="ng" class="soft">
+<section id="ng">
   <div class="wrap">
     <div class="sec-head">
       <div class="en">PROHIBITED ITEMS</div>
