@@ -105,6 +105,27 @@
   .proxy-card ol{margin-left:20px;font-size:14.5px;color:#d7e3f0}
   .proxy-card li{margin-bottom:8px}
 
+
+  /* flow image */
+  .flow-img{margin-top:38px;text-align:center}
+  .flow-img img{width:100%;max-width:760px;height:auto;display:block;margin:0 auto;border:1px solid var(--line);box-shadow:0 6px 24px rgba(10,34,64,.14);background:#fff}
+  .flow-img figcaption{margin-top:12px;font-size:13px;color:var(--muted);letter-spacing:.05em}
+
+  /* shop badges */
+  .shop-badges{margin-top:36px;background:var(--bg-soft);border:1px solid var(--line);padding:30px 28px;text-align:center}
+  .shop-badges h3{font-size:21px;font-weight:800;color:var(--navy);letter-spacing:.04em;line-height:1.55}
+  .shop-badges .shop-note{margin-top:8px;font-size:14.5px;color:var(--muted)}
+  .shop-badges .shop-note b{color:var(--red)}
+  .badge-row{margin-top:22px;display:flex;flex-wrap:wrap;gap:14px;justify-content:center}
+  .shop-badge{background:#fff;border:1.5px solid var(--line);border-top:4px solid var(--navy);padding:16px 26px;min-width:168px;box-shadow:0 2px 8px rgba(10,34,64,.07)}
+  .shop-badge .shop-name{display:block;font-size:19px;font-weight:800;letter-spacing:.03em;color:var(--navy)}
+  .shop-badge .shop-kind{display:block;margin-top:2px;font-size:11.5px;font-weight:700;letter-spacing:.18em;color:var(--muted)}
+  .shop-badge.rakuten{border-top-color:#bf0000}
+  .shop-badge.yahoo{border-top-color:#ff0033}
+  .shop-badge.mercari{border-top-color:#0095d9}
+  .shop-badge.amazon{border-top-color:#ff9900}
+  @media(max-width:560px){.shop-badge{min-width:calc(50% - 7px);padding:14px 10px}.shop-badge .shop-name{font-size:16.5px}.shop-badges{padding:24px 16px}}
+
   /* prohibited */
   .ng-list{display:grid;grid-template-columns:repeat(3,1fr);gap:10px 26px;list-style:none}
   @media(max-width:760px){.ng-list{grid-template-columns:repeat(2,1fr)}}
@@ -240,6 +261,10 @@
         <p>担当者から送料を請求します。お支払いは銀行振込かQRです。</p>
       </div>
     </div>
+    <figure class="flow-img">
+      <img src="flow.png" alt="お届けまでの流れ" loading="lazy">
+      <figcaption>お届けまでの流れ（STEP 1〜6）</figcaption>
+    </figure>
   </div>
 </section>
 
@@ -266,6 +291,16 @@
           <li>千葉の倉庫に到着後、船便でタイへ</li>
           <li>タイ国内は宅急便でお届け</li>
         </ol>
+      </div>
+    </div>
+    <div class="shop-badges">
+      <h3>日本の通販・フリマで買ったものを、そのままタイへ</h3>
+      <p class="shop-note">こんなお店の商品も代わりに購入できます。<b>代行手数料は無料</b>です。</p>
+      <div class="badge-row">
+        <div class="shop-badge rakuten"><span class="shop-name">楽天市場</span><span class="shop-kind">ネット通販</span></div>
+        <div class="shop-badge yahoo"><span class="shop-name">Yahoo!ショッピング</span><span class="shop-kind">ネット通販</span></div>
+        <div class="shop-badge mercari"><span class="shop-name">メルカリ</span><span class="shop-kind">フリマ</span></div>
+        <div class="shop-badge amazon"><span class="shop-name">Amazon</span><span class="shop-kind">ネット通販</span></div>
       </div>
     </div>
   </div>
