@@ -111,20 +111,15 @@
   .flow-img img{width:100%;max-width:760px;height:auto;display:block;margin:0 auto;border:1px solid var(--line);box-shadow:0 6px 24px rgba(10,34,64,.14);background:#fff}
   .flow-img figcaption{margin-top:12px;font-size:13px;color:var(--muted);letter-spacing:.05em}
 
-  /* shop badges */
-  .shop-badges{margin-top:36px;background:var(--bg-soft);border:1px solid var(--line);padding:30px 28px;text-align:center}
-  .shop-badges h3{font-size:21px;font-weight:800;color:var(--navy);letter-spacing:.04em;line-height:1.55}
-  .shop-badges .shop-note{margin-top:8px;font-size:14.5px;color:var(--muted)}
-  .shop-badges .shop-note b{color:var(--red)}
-  .badge-row{margin-top:22px;display:flex;flex-wrap:wrap;gap:14px;justify-content:center}
-  .shop-badge{background:#fff;border:1.5px solid var(--line);border-top:4px solid var(--navy);padding:16px 26px;min-width:168px;box-shadow:0 2px 8px rgba(10,34,64,.07)}
-  .shop-badge .shop-name{display:block;font-size:19px;font-weight:800;letter-spacing:.03em;color:var(--navy)}
-  .shop-badge .shop-kind{display:block;margin-top:2px;font-size:11.5px;font-weight:700;letter-spacing:.18em;color:var(--muted)}
-  .shop-badge.rakuten{border-top-color:#bf0000}
-  .shop-badge.yahoo{border-top-color:#ff0033}
-  .shop-badge.mercari{border-top-color:#0095d9}
-  .shop-badge.amazon{border-top-color:#ff9900}
-  @media(max-width:560px){.shop-badge{min-width:calc(50% - 7px);padding:14px 10px}.shop-badge .shop-name{font-size:16.5px}.shop-badges{padding:24px 16px}}
+  /* shop link buttons */
+  .shop-badges{margin-top:36px;background:var(--navy-mid);padding:44px 28px 48px;text-align:center;color:#fff}
+  .shop-badges h3{font-size:25px;font-weight:700;letter-spacing:.06em;line-height:1.55}
+  .shop-badges .shop-note{margin-top:10px;font-size:15px;color:#d7e3f0}
+  .shop-badges .shop-note b{color:#fff}
+  .badge-row{margin-top:30px;display:flex;flex-wrap:wrap;gap:16px;justify-content:center;max-width:860px;margin-left:auto;margin-right:auto}
+  .shop-badge{display:inline-block;text-decoration:none;border:1.5px solid #fff;border-radius:6px;padding:15px 34px;font-size:17px;font-weight:600;letter-spacing:.08em;color:#fff;transition:.2s;background:rgba(255,255,255,.04)}
+  .shop-badge:hover{background:#fff;color:var(--navy)}
+  @media(max-width:560px){.shop-badges{padding:32px 16px 36px}.shop-badges h3{font-size:20px}.shop-badge{width:calc(50% - 8px);padding:13px 6px;font-size:14.5px;letter-spacing:.03em}}
 
   /* prohibited */
   .ng-list{display:grid;grid-template-columns:repeat(3,1fr);gap:10px 26px;list-style:none}
@@ -294,13 +289,15 @@
       </div>
     </div>
     <div class="shop-badges">
-      <h3>日本の通販・フリマで買ったものを、そのままタイへ</h3>
-      <p class="shop-note">こんなお店の商品も代わりに購入できます。<b>代行手数料は無料</b>です。</p>
+      <h3>日本の通販サイトでお買い物をはじめる</h3>
+      <p class="shop-note">気になる商品を見つけたら、LINEでURLを送ってください。<b>代行手数料は無料</b>です。</p>
       <div class="badge-row">
-        <div class="shop-badge rakuten"><span class="shop-name">楽天市場</span><span class="shop-kind">ネット通販</span></div>
-        <div class="shop-badge yahoo"><span class="shop-name">Yahoo!ショッピング</span><span class="shop-kind">ネット通販</span></div>
-        <div class="shop-badge mercari"><span class="shop-name">メルカリ</span><span class="shop-kind">フリマ</span></div>
-        <div class="shop-badge amazon"><span class="shop-name">Amazon</span><span class="shop-kind">ネット通販</span></div>
+        <a class="shop-badge" href="https://www.rakuten.co.jp/" target="_blank" rel="noopener">楽天市場</a>
+        <a class="shop-badge" href="https://rakuma.rakuten.co.jp/" target="_blank" rel="noopener">楽天ラクマ</a>
+        <a class="shop-badge" href="https://www.amazon.co.jp/" target="_blank" rel="noopener">Amazon.jp</a>
+        <a class="shop-badge" href="https://jp.mercari.com/" target="_blank" rel="noopener">メルカリ</a>
+        <a class="shop-badge" href="https://shopping.yahoo.co.jp/" target="_blank" rel="noopener">Yahoo!ショッピング</a>
+        <a class="shop-badge" href="https://auctions.yahoo.co.jp/" target="_blank" rel="noopener">Yahoo!オークション</a>
       </div>
     </div>
   </div>
